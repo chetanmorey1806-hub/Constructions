@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 12 curl -sI https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=100)",
+      "Bash(sed -i 's|<div className=\"grid grid--3\">\\\\n            {delivered|X|' src/pages/Home.jsx)",
+      "Bash(perl -0pi -e 's|\\(<div className=\"grid \\)grid--3\\(\">\\\\s*\\\\{delivered\\)|${1}grid--wide${2}|s' src/pages/Home.jsx src/pages/Projects.jsx)",
+      "Bash(perl -0pi -e \"s|  'contact\\\\.map': \\\\{[^}]*\\\\},\\\\n||\" src/i18n/strings.js)",
+      "Bash(perl -0pi -e \"s|\\\\.gu \\\\{\\\\n[^}]*\\\\}\\\\n\\\\n||; s|\\\\.section--dark \\\\.gu \\\\{[^}]*\\\\}\\\\n||\" src/styles/global.css)",
+      "Bash(perl -CSD -0pi -e 's/\\\\[\\\\x{0A80}-\\\\x{0AFF}\\\\]/[\\\\\\\\u0900-\\\\\\\\u097F]/g' smoke2.mjs smoke3.mjs)",
+      "Bash(perl -0pi -e 's/\\\\[\\\\\\\\u0900-\\\\\\\\u097F\\\\]/[ऀ-ॿ]/g; s/guTitle/hiTitle/g; s/guDesc/hiDesc/g; s/→ gu=/→ hi=/' smoke3.mjs)",
+      "Bash(perl -0pi -e 's/\\\\[\\\\\\\\u0900-\\\\\\\\u097F\\\\]/[ऀ-ॿ]/g; s/guErr/hiErr/g' smoke2.mjs)",
+      "Bash(perl -0pi -e \"s|import FileField from '../components/FileField.jsx'|import FileField from '../components/FileField.jsx'\\\\nimport OpenFile from '../components/OpenFile.jsx'|\" src/admin/pages/CustomerDetail.jsx)",
+      "Bash(perl -0pi -e \"s|import \\\\{ Card, EmptyState, Field, Select, Text, Textarea \\\\} from '../components/ui.jsx'|import { Card, EmptyState, Field, Select, Text, Textarea } from '../components/ui.jsx'\\\\nimport OpenFile from '../components/OpenFile.jsx'|\" src/admin/pages/PlotPanel.jsx)",
+      "Bash(perl -0pi -e \"s|\\\\nexport function OpenFile\\\\\\(\\\\{ fileId, label = 'View' \\\\}\\\\\\) \\\\{.*?\\\\n\\\\}\\\\n|\\\\n|s\" src/admin/pages/PlotPanel.jsx)",
+      "Bash(perl -0pi -e \"s|<OpenFile fileId=\\\\{d\\\\.fileId\\\\} />|<OpenFile fileId={d.fileId} fileName={d.fileName} fileType={d.fileType} />|\" src/admin/pages/PlotPanel.jsx)",
+      "Bash(node /tmp/claude-1000/-home-stn-Pictures-AllDemoProject-FrontEnd-ApplicationsForPepole-Construction/c4aab22c-d3f9-4c02-a246-1caa3cc1ac6e/scratchpad/smoke-admin.mjs http://localhost:4302)",
+      "Bash(perl -0pi -e \"s|import DrawingRegister from './admin/pages/DrawingRegister.jsx'|import DrawingRegister from './admin/pages/DrawingRegister.jsx'\\\\nimport CostReport from './admin/pages/CostReport.jsx'|\" src/App.jsx)",
+      "Bash(perl -0pi -e \"s|\\(          <Route path=\\\\\"drawings\\\\\" element=\\\\{<DrawingRegister />\\\\} />\\\\n\\)|\\\\$1          <Route path=\\\\\"costs\\\\\" element={<CostReport />} />\\\\n|\" src/App.jsx)",
+      "Bash(perl -0pi -e \"s|\\(  \\\\{ to: '/admin/drawings', icon: 'ruler', label: 'Drawings' \\\\},\\\\n\\)|\\\\$1  { to: '/admin/costs', icon: 'rupee', label: 'Costing' },\\\\n|\" src/admin/AdminLayout.jsx)",
+      "Bash(node /tmp/claude-1000/-home-stn-Pictures-AllDemoProject-FrontEnd-ApplicationsForPepole-Construction/c4aab22c-d3f9-4c02-a246-1caa3cc1ac6e/scratchpad/smoke-costing.mjs http://localhost:4400)",
+      "Bash(node /tmp/claude-1000/-home-stn-Pictures-AllDemoProject-FrontEnd-ApplicationsForPepole-Construction/c4aab22c-d3f9-4c02-a246-1caa3cc1ac6e/scratchpad/smoke-admin.mjs http://localhost:4400)",
+      "Bash(perl -0pi -e 's|\\(<table className=\"atable\">\\\\n              <thead>\\\\n                <tr>\\\\n                  <th>Project</th>\\\\n                  <th>Status</th>\\\\n                  <th className=\"num\">Estimate</th>\\)|<table className=\"atable atable--wide\">\\\\n              <thead>\\\\n                <tr>\\\\n                  <th>Project</th>\\\\n                  <th>Status</th>\\\\n                  <th className=\"num\">Estimate</th>|s' src/admin/pages/CostReport.jsx)",
+      "Bash(node -e \"import\\('./src/admin/db/works.js'\\).then\\(\\(\\)=>console.log\\('works.js parses'\\)\\)\")",
+      "Bash(node /tmp/claude-1000/-home-stn-Pictures-AllDemoProject-FrontEnd-ApplicationsForPepole-Construction/c4aab22c-d3f9-4c02-a246-1caa3cc1ac6e/scratchpad/smoke-works.mjs http://localhost:4600)"
+    ]
+  }
+}
